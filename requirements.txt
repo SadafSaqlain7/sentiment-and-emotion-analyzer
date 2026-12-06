@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.50
+torch
+transformers>=4.40
+numpy
+pandas
+altair
+sentencepiece

@@ -1,0 +1,40 @@
+{
+ "encoder": "intfloat/multilingual-e5-base",
+ "prefix": "query: ",
+ "pooling": "mean",
+ "max_len": 320,
+ "kind": "lr",
+ "dim": 768,
+ "classes": [
+  "sad",
+  "happy",
+  "disgust",
+  "surprise",
+  "fear",
+  "anger",
+  "contempt",
+  "sarcastic",
+  "neutral",
+  "excited",
+  "sympathetic",
+  "hopeful"
+ ],
+ "trained_loss": "sqrt-wce+bias+smooth",
+ "bias": [
+  0.25,
+  -0.75,
+  0.0,
+  -0.25,
+  -0.5,
+  0.0,
+  -0.5,
+  -0.5,
+  0.0,
+  0.0,
+  0.25,
+  -0.5
+ ],
+ "smooth_a": 0.5,
+ "heldout_macro_f1": 0.192,
+ "heldout_uar": 0.2
+}
